@@ -1,13 +1,4 @@
-/* =====================================================
-   HÔPITAL HJ : assets/css/style.css
-   Style commun à toutes les pages
-   ===================================================== */
 
-/* Palette officielle
-   #087E8B turquoise : en-tête, titres de cartes, boutons, tableaux
-   #123B56 bleu      : textes, menu, pied de page
-   #F2F6F8 gris      : arrière-plan
-   #25A56A vert      : accents, page active, succès */
 :root{--ombre:0 8px 24px rgba(18,59,86,.10)}
 
 /* 2. Base */
