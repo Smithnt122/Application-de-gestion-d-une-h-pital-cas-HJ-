@@ -6,7 +6,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Spécialistes | Hôpital HJ</title>
+    <title>Spécialistes | HJ HOSPITALS</title>
 
     <link rel="stylesheet" href="../assets/css/style.css">
 
@@ -21,137 +21,124 @@
         </a>
 
 
-        <section class="page-intro">
+        <section class="page-banner">
 
-            <h1>Nos spécialités médicales</h1>
+            <h1>Nos médecins spécialistes</h1>
 
             <p>
-                Découvrez les différents domaines
-                de spécialisation médicale permettant
-                de répondre aux besoins de santé des patients.
+                Une équipe médicale qualifiée à votre service
+                pour une meilleure prise en charge.
             </p>
 
+            <a href="services.html" class="btn-primary">
+                Nos services
+            </a>
+
+        </section>
+
+
+        <section class="search-section">
+
+            <h2>Trouver un médecin</h2>
+
+            <form class="search-form">
+
+                <div>
+                    <label for="specialite">Spécialité</label>
+                    <select id="specialite" name="specialite">
+                        <option value="">Toutes nos spécialités</option>
+                        <option value="cardiologie">Cardiologie</option>
+                        <option value="neurologie">Neurologie</option>
+                        <option value="orthopedie">Orthopédie</option>
+                        <option value="oncologie">Oncologie</option>
+                        <option value="pediatrie">Pédiatrie</option>
+                        <option value="gynecologie">Gynécologie</option>
+                        <option value="ophtalmologie">Ophtalmologie</option>
+                        <option value="urologie">Urologie</option>
+                        <option value="orl">ORL</option>
+                        <option value="dermatologie">Dermatologie</option>
+                    </select>
+                </div>
+
+            </form>
+
         </section>
 
 
-        <section class="services-container">
+        <section class="doctors-container">
 
-
-            <article class="service-card">
-
-                <div class="service-content">
-
-                    <h2>Cardiologie</h2>
-
-                    <p>
-                        Spécialité consacrée à l'étude,
-                        au diagnostic et au suivi
-                        des maladies cardiovasculaires.
-                    </p>
-
+            <article class="doctor-card" data-specialite="cardiologie">
+                <img src="../images/images_specialistes/medecin1.jpg" alt="Cardiologue Patrick">
+                <div class="doctor-content">
+                    <span class="doctor-badge">Cardiologie</span>
+                    <h3>Dr Patrick</h3>
+                    <p>Cardiologue au service des patients du cœur et des vaisseaux.</p>
                 </div>
-
             </article>
 
-
-            <article class="service-card">
-
-                <div class="service-content">
-
-                    <h2>Pédiatrie</h2>
-
-                    <p>
-                        Spécialité médicale consacrée
-                        à la santé et au suivi médical
-                        des nourrissons et des enfants.
-                    </p>
-
+            <article class="doctor-card" data-specialite="neurologie">
+                <img src="../images/images_specialistes/medecin2.jpg" alt="Neurologue Emmanuel">
+                <div class="doctor-content">
+                    <span class="doctor-badge">Neurologie</span>
+                    <h3>Dr Emmanuel</h3>
+                    <p>Neurologue chargé du suivi des maladies du système nerveux.</p>
                 </div>
-
             </article>
 
-
-            <article class="service-card">
-
-                <div class="service-content">
-
-                    <h2>Gynécologie</h2>
-
-                    <p>
-                        Spécialité consacrée à la santé
-                        de l'appareil reproducteur féminin
-                        et au suivi gynécologique.
-                    </p>
-
+            <article class="doctor-card" data-specialite="orthopedie">
+                <img src="../images/images_specialistes/medecin3.jpg" alt="Orthopédiste Christian">
+                <div class="doctor-content">
+                    <span class="doctor-badge">Orthopédie</span>
+                    <h3>Dr Christian</h3>
+                    <p>Orthopédiste spécialisé dans les os, les muscles et les articulations.</p>
                 </div>
-
             </article>
 
-
-            <article class="service-card">
-
-                <div class="service-content">
-
-                    <h2>Chirurgie générale</h2>
-
-                    <p>
-                        Domaine médical consacré
-                        aux interventions chirurgicales
-                        et à leur suivi.
-                    </p>
-
+            <article class="doctor-card" data-specialite="pediatrie">
+                <img src="../images/images_specialistes/medecin4.jpg" alt="Pédiatre Clodie">
+                <div class="doctor-content">
+                    <span class="doctor-badge">Pédiatrie</span>
+                    <h3>Dr Clodie</h3>
+                    <p>Pédiatre qui accompagne la santé des nourrissons et des enfants.</p>
                 </div>
-
             </article>
 
-
-            <article class="service-card">
-
-                <div class="service-content">
-
-                    <h2>Médecine interne</h2>
-
-                    <p>
-                        Spécialité consacrée au diagnostic
-                        et à la prise en charge des maladies
-                        touchant différents organes.
-                    </p>
-
+            <article class="doctor-card" data-specialite="oncologie">
+                <img src="../images/images_specialistes/medecin5.jpg" alt="Oncologue Grâce">
+                <div class="doctor-content">
+                    <span class="doctor-badge">Oncologie</span>
+                    <h3>Dr Grâce</h3>
+                    <p>Oncologue qui assure la prise en charge et le suivi des patients.</p>
                 </div>
-
             </article>
 
-
-            <article class="service-card">
-
-                <div class="service-content">
-
-                    <h2>Neurologie</h2>
-
-                    <p>
-                        Spécialité médicale consacrée
-                        aux maladies du système nerveux.
-                    </p>
-
+            <article class="doctor-card" data-specialite="ophtalmologie">
+                <img src="../images/images_specialistes/medecin6.jpg" alt="Ophtalmologue Blaise">
+                <div class="doctor-content">
+                    <span class="doctor-badge">Ophtalmologie</span>
+                    <h3>Dr Blaise</h3>
+                    <p>Ophtalmologue spécialisé dans la santé des yeux et de la vue.</p>
                 </div>
-
             </article>
-
 
         </section>
+
+        <p class="no-result">
+            Aucun médecin n'est disponible pour cette spécialité pour le moment.
+        </p>
 
 
         <section class="contact-section">
 
-            <h2>Besoin d'une consultation ?</h2>
+            <h2>Prendre rendez-vous</h2>
 
             <p>
-                Consultez nos services médicaux
-                pour découvrir les prestations disponibles.
+                Consultez nos horaires d'accueil pour organiser
+                votre consultation avec l'un de nos spécialistes.
             </p>
 
-            <a href="services.html" class="btn-primary">
-                Voir nos services
+            <a href="horaires.html" class="btn-primary">
+                Voir les horaires
             </a>
 
         </section>
@@ -161,7 +148,7 @@
 
     <footer class="footer">
 
-        <h3>HÔPITAL HJ</h3>
+        <h3>HJ HOSPITALS</h3>
 
         <p> © 2026 HJ HOSPITAL - Tous droits réservés.
             Numéro de téléphone : 0815 586 560</p>
