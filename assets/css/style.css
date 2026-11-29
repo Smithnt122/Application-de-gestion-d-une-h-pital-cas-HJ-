@@ -978,3 +978,263 @@ input[type="radio"] {
     }
 
 }
+
+
+/*
+   18. PAGE SPECIALISTES
+   À COLLER A LA FIN DE style.css
+*/
+
+/* Bannière de la page */
+
+.page-banner {
+    padding: 65px 25px;
+
+    margin-bottom: 40px;
+
+    text-align: center;
+
+    color: var(--hj-white);
+
+    border-radius: var(--hj-radius);
+
+    box-shadow: var(--hj-shadow);
+
+    background:
+        linear-gradient(rgba(18, 59, 86, .78), rgba(8, 126, 139, .78)),
+        url("../images/image5.jpg") center / cover no-repeat,
+        var(--hj-turquoise);
+}
+
+.page-banner h1 {
+    color: var(--hj-white);
+}
+
+.page-banner p {
+    max-width: 650px;
+
+    margin: 0 auto 25px;
+
+    font-size: 18px;
+}
+
+.page-banner .btn-primary {
+    background: var(--hj-green);
+
+    border-color: var(--hj-green);
+
+    color: var(--hj-blue);
+}
+
+.page-banner .btn-primary:hover {
+    background: var(--hj-white);
+
+    border-color: var(--hj-white);
+
+    color: var(--hj-blue);
+}
+
+
+/* Recherche */
+
+.search-section {
+    background: var(--hj-white);
+
+    padding: 30px;
+
+    margin-bottom: 40px;
+
+    border-radius: var(--hj-radius);
+
+    box-shadow: var(--hj-shadow);
+}
+
+.search-section h2 {
+    text-align: left;
+}
+
+.search-section h2::after {
+    margin: 10px 0 20px;
+}
+
+.search-form {
+    max-width: none;
+
+    display: grid;
+
+    grid-template-columns: 1fr;
+}
+
+.search-form select {
+    margin-bottom: 0;
+}
+
+
+/* Cartes des médecins */
+
+.doctors-container {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 24px;
+}
+
+.doctor-card {
+    background: var(--hj-white);
+
+    border-radius: var(--hj-radius);
+
+    overflow: hidden;
+
+    box-shadow: var(--hj-shadow);
+
+    transition: var(--hj-transition);
+}
+
+.doctor-card:hover {
+    transform: translateY(-6px);
+
+    box-shadow: 0 12px 28px rgba(18, 59, 86, .15);
+}
+
+.doctor-card img {
+    width: 100%;
+
+    height: 260px;
+
+    object-fit: cover;
+
+    object-position: top;
+
+    background: var(--hj-light);
+}
+
+.doctor-content {
+    padding: 22px;
+}
+
+.doctor-content h3 {
+    margin: 10px 0 8px;
+}
+
+.doctor-badge {
+    display: inline-block;
+
+    background: #D8F0F1;
+
+    color: var(--hj-turquoise);
+
+    padding: 5px 14px;
+
+    border-radius: 999px;
+
+    font-size: 13px;
+
+    font-weight: 700;
+}
+
+.no-result {
+    margin-top: 25px;
+
+    padding: 20px;
+
+    text-align: center;
+
+    font-weight: 600;
+
+    color: var(--hj-blue);
+
+    background: var(--hj-white);
+
+    border-radius: var(--hj-radius);
+
+    box-shadow: var(--hj-shadow);
+}
+
+/* Message affiché seulement pour les spécialités sans médecin (voir filtre ci-dessous) */
+.no-result {
+    display: none;
+}
+
+
+
+/* Filtre par spécialité en CSS pur : le select pilote l'affichage grâce à :has() */
+main:has(#specialite option[value="cardiologie"]:checked) .doctor-card:not([data-specialite="cardiologie"]) {
+    display: none;
+}
+
+main:has(#specialite option[value="neurologie"]:checked) .doctor-card:not([data-specialite="neurologie"]) {
+    display: none;
+}
+
+main:has(#specialite option[value="orthopedie"]:checked) .doctor-card:not([data-specialite="orthopedie"]) {
+    display: none;
+}
+
+main:has(#specialite option[value="oncologie"]:checked) .doctor-card:not([data-specialite="oncologie"]) {
+    display: none;
+}
+
+main:has(#specialite option[value="pediatrie"]:checked) .doctor-card:not([data-specialite="pediatrie"]) {
+    display: none;
+}
+
+main:has(#specialite option[value="gynecologie"]:checked) .doctor-card:not([data-specialite="gynecologie"]) {
+    display: none;
+}
+
+main:has(#specialite option[value="ophtalmologie"]:checked) .doctor-card:not([data-specialite="ophtalmologie"]) {
+    display: none;
+}
+
+main:has(#specialite option[value="urologie"]:checked) .doctor-card:not([data-specialite="urologie"]) {
+    display: none;
+}
+
+main:has(#specialite option[value="orl"]:checked) .doctor-card:not([data-specialite="orl"]) {
+    display: none;
+}
+
+main:has(#specialite option[value="dermatologie"]:checked) .doctor-card:not([data-specialite="dermatologie"]) {
+    display: none;
+}
+
+main:has(#specialite option[value="gynecologie"]:checked) .no-result,
+main:has(#specialite option[value="urologie"]:checked) .no-result,
+main:has(#specialite option[value="orl"]:checked) .no-result,
+main:has(#specialite option[value="dermatologie"]:checked) .no-result {
+    display: block;
+}
+
+
+/* Responsive spécialistes */
+
+@media screen and (max-width: 992px) {
+
+    .doctors-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media screen and (max-width: 600px) {
+
+    .page-banner {
+        padding: 40px 18px;
+    }
+
+    .search-section {
+        padding: 22px 18px;
+    }
+
+    .search-form,
+    .doctors-container {
+        grid-template-columns: 1fr;
+    }
+
+    .doctor-card img {
+        height: 240px;
+    }
+
+}
