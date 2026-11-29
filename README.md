@@ -50,7 +50,7 @@ Projet réalisé par un groupe de **10 étudiants**.
 | 4  | [KALUMBA MUKEBA GLOIRE]  | `pages/specialistes.html` |
 | 5  | [IYANZA MPATA Miradie]  | `pages/horaires.html` |
 | 6  | [MAKELA EMMANUEL]  | `pages/acces.html` |
-| 7  | [WEMBOSHI KATAKO Jean]  | `assets/css/style.css` (design général) |
+| 7  | [WEMBOSHI KATAKO Jean et KIPOY Obri-grace]  | `assets/css/style.css` (design général) |
 | 8  | [MUTOMBO MBUYI Jascho]  | CSS responsive (tablette et téléphone) |
 | 9  | [Par travail individuel]  | Images et ressources visuelles |
 | 10 | [groupe]  | Tests, vérification et documentation |
